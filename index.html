@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espacio la Soñada · Alquiler de quinta en Zona Sur</title>
+<meta name="description" content="Espacio la Soñada: quinta familiar en Zona Sur (Buenos Aires) para cumpleaños, casamientos, reuniones, egresos, eventos corporativos y estadías de 2 a 4 días. Familia lomense con 20 años de trayectoria.">
+<meta name="theme-color" content="#55713f">
+
+<!-- Favicon: recorte del isotipo (hoja) del logo oficial, sobre fondo verde de marca -->
+<link rel="icon" href="images/site/favicon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap">
+
+<!-- La imagen del hero se precarga para que sea lo primero en pintar -->
+<link rel="preload" as="image" href="images/site/hero-quinta-panoramica.jpg" fetchpriority="high">
+
+<link rel="stylesheet" href="styles.css?v=20260813">
+</head>
+<body>
+
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<!-- =============================================================
+     NAV
+     ============================================================= -->
+<header class="nav" data-nav>
+  <div class="nav-inner container">
+    <a href="#inicio" class="nav-logo">
+      <img src="images/site/logo-mark.png" alt="" class="nav-logo-mark" width="436" height="368" aria-hidden="true">
+      <span>La Soñada</span>
+    </a>
+    <nav class="nav-links" aria-label="Secciones del sitio">
+      <a class="nav-link" href="#elegir">Elegí tu experiencia</a>
+      <a class="nav-link" href="#eventos">Eventos</a>
+      <a class="nav-link" href="#temporal">Temporal</a>
+      <a class="nav-link" href="#calendario">Disponibilidad</a>
+      <a class="nav-link" href="#nosotros">Nosotros</a>
+    </nav>
+    <a class="nav-whatsapp-btn" data-whatsapp-link href="#" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.92 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.13c-.24.68-1.4 1.3-1.93 1.37-.5.08-1.12.11-1.8-.11-.42-.13-.95-.31-1.63-.6-2.87-1.24-4.74-4.13-4.88-4.32-.14-.19-1.17-1.55-1.17-2.96s.73-2.1 1-2.39c.26-.28.57-.35.76-.35h.55c.18 0 .42-.07.65.5.24.58.81 2 .88 2.14.07.14.12.31.02.5-.09.19-.14.31-.28.48-.14.16-.29.36-.42.49-.14.14-.28.29-.12.57.16.28.71 1.17 1.52 1.9 1.05.94 1.93 1.23 2.21 1.37.28.14.44.12.6-.07.16-.19.68-.79.87-1.06.18-.28.37-.23.62-.14.26.09 1.63.77 1.91.91.28.14.47.21.53.33.07.12.07.68-.17 1.36z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+    <button class="nav-burger" data-nav-burger aria-expanded="false" aria-controls="nav-mobile" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="nav-mobile" id="nav-mobile" data-nav-mobile aria-hidden="true" aria-label="Menú móvil">
+    <a class="nav-link" href="#elegir">Elegí tu experiencia</a>
+    <a class="nav-link" href="#eventos">Eventos</a>
+    <a class="nav-link" href="#temporal">Temporal</a>
+    <a class="nav-link" href="#calendario">Disponibilidad</a>
+    <a class="nav-link" href="#nosotros">Nosotros</a>
+    <a class="nav-link" data-whatsapp-link href="#" target="_blank" rel="noopener">WhatsApp</a>
+  </nav>
+</header>
+
+<main id="contenido">
+
+  <!-- =============================================================
+       HERO
+       ============================================================= -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <img src="images/site/hero-quinta-panoramica.jpg" alt="Vista panorámica del parque, la pileta y las galerías de Espacio la Soñada" fetchpriority="high" loading="eager" decoding="sync">
+      <div class="hero-tint" aria-hidden="true"></div>
+    </div>
+    <div class="hero-content container">
+      <p class="kicker">Zona Sur · Buenos Aires</p>
+      <h1 class="hero-title">Espacio<br><em>la Soñada</em></h1>
+      <p class="hero-sub">Somos una familia lomense con 20 años de trayectoria alquilando quintas. Un lugar con espacio verde, quincho y pileta para tu evento o tu escapada de unos días.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" data-magnetic data-magnetic-strength="0.25" href="#elegir">Elegir mi experiencia</a>
+        <a class="btn btn-ghost" href="#eventos">Ver el espacio</a>
+      </div>
+      <div class="hero-social">
+        <a class="social-link" data-instagram-link href="#" target="_blank" rel="noopener" aria-label="Instagram de La Soñada Eventos">
+          <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.58.01 4.85.07 1.17.05 1.97.24 2.43.4a4.9 4.9 0 0 1 1.77 1.15 4.9 4.9 0 0 1 1.15 1.77c.16.46.35 1.26.4 2.43.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.24 1.97-.4 2.43a4.9 4.9 0 0 1-1.15 1.77 4.9 4.9 0 0 1-1.77 1.15c-.46.16-1.26.35-2.43.4-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.97-.24-2.43-.4a4.9 4.9 0 0 1-1.77-1.15 4.9 4.9 0 0 1-1.15-1.77c-.16-.46-.35-1.26-.4-2.43C2.21 15.58 2.2 15.2 2.2 12s.01-3.58.07-4.85c.05-1.17.24-1.97.4-2.43a4.9 4.9 0 0 1 1.15-1.77A4.9 4.9 0 0 1 5.59 1.8c.46-.16 1.26-.35 2.43-.4C9.29 1.34 9.67 1.33 12 1.33Zm0 1.98c-3.15 0-3.5.01-4.73.07-.96.04-1.48.2-1.83.34-.46.18-.78.39-1.13.74-.35.35-.56.67-.74 1.13-.14.35-.3.87-.34 1.83-.06 1.23-.07 1.58-.07 4.73s.01 3.5.07 4.73c.04.96.2 1.48.34 1.83.18.46.39.78.74 1.13.35.35.67.56 1.13.74.35.14.87.3 1.83.34 1.23.06 1.58.07 4.73.07s3.5-.01 4.73-.07c.96-.04 1.48-.2 1.83-.34.46-.18.78-.39 1.13-.74.35-.35.56-.67.74-1.13.14-.35.3-.87.34-1.83.06-1.23.07-1.58.07-4.73s-.01-3.5-.07-4.73c-.04-.96-.2-1.48-.34-1.83a3 3 0 0 0-.74-1.13 3 3 0 0 0-1.13-.74c-.35-.14-.87-.3-1.83-.34-1.23-.06-1.58-.07-4.73-.07Zm0 3.37a5.45 5.45 0 1 1 0 10.9 5.45 5.45 0 0 1 0-10.9Zm0 1.98a3.47 3.47 0 1 0 0 6.94 3.47 3.47 0 0 0 0-6.94Zm5.66-2.2a1.27 1.27 0 1 1 0 2.55 1.27 1.27 0 0 1 0-2.55Z"/></svg>
+        </a>
+        <a class="social-link" data-tiktok-link href="#" target="_blank" rel="noopener" aria-label="TikTok de La Soñada Eventos">
+          <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path fill="currentColor" d="M16.6 2h-3.2v13.9c0 1.53-1.24 2.8-2.8 2.8a2.8 2.8 0 0 1-2.8-2.8 2.8 2.8 0 0 1 2.8-2.8c.28 0 .55.04.8.12V9.98a6 6 0 0 0-.8-.05A6 6 0 0 0 4.6 16a6 6 0 0 0 6 6 6 6 0 0 0 6-6V8.4a8.1 8.1 0 0 0 4.6 1.43V6.6a4.9 4.9 0 0 1-4.6-4.6Z"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================================
+       SELECTOR DE EXPERIENCIA — "wizard" sin backend, todo con
+       <details>/<summary> nativos: funciona igual con o sin JS.
+       JS solo agrega: estado activo en los chips y el mensaje del
+       botón de presupuesto (ver main.js → initWizard()).
+       ============================================================= -->
+  <section class="wizard" id="elegir" data-reveal>
+    <div class="container">
+      <div class="section-header">
+        <p class="section-kicker">Paso 1</p>
+        <h2 class="section-title">¿Qué estás buscando?</h2>
+        <p class="section-lead">Elegí una opción para ver los detalles y, si querés, pedinos un presupuesto a medida.</p>
+      </div>
+
+      <div class="wizard-grid">
+
+        <details class="wizard-card" data-wizard-card>
+          <summary class="wizard-card-summary">
+            <span class="wizard-card-icon" aria-hidden="true">🎉</span>
+            <span class="wizard-card-title">Evento</span>
+            <span class="wizard-card-desc">Cumpleaños, casamientos, reuniones, egresos y eventos corporativos.</span>
+            <span class="wizard-card-cta">Ver opciones <span aria-hidden="true">→</span></span>
+          </summary>
+          <div class="wizard-panel">
+            <p class="wizard-panel-label">¿Qué tipo de evento estás organizando?</p>
+            <div class="chip-group" role="group" aria-label="Tipo de evento" data-chip-group>
+              <button type="button" class="chip" data-event-type="cumpleanos"><span aria-hidden="true">🎂</span> Cumpleaños</button>
+              <button type="button" class="chip" data-event-type="casamientos"><span aria-hidden="true">💍</span> Casamientos</button>
+              <button type="button" class="chip" data-event-type="reuniones"><span aria-hidden="true">🥂</span> Reuniones</button>
+              <button type="button" class="chip" data-event-type="egresos"><span aria-hidden="true">🎓</span> Egresos</button>
+              <button type="button" class="chip" data-event-type="corporativos"><span aria-hidden="true">💼</span> Eventos corporativos</button>
+            </div>
+            <div class="budget-cta-wrap">
+              <!-- TODO: conectar a WhatsApp (wa.me con el tipo de evento precargado) o a un formulario propio.
+                   Por ahora es un botón placeholder: no envía a ningún lado, ver main.js → initBudgetCta(). -->
+              <button type="button" class="btn btn-primary" data-budget-cta>Solicitar presupuesto personalizado</button>
+              <p class="budget-note" data-budget-note hidden></p>
+            </div>
+          </div>
+        </details>
+
+        <details class="wizard-card" data-wizard-card>
+          <summary class="wizard-card-summary">
+            <span class="wizard-card-icon" aria-hidden="true">🏡</span>
+            <span class="wizard-card-title">Estadía Temporal</span>
+            <span class="wizard-card-desc">La casa completa, de 2 a 4 días, hasta 6 personas.</span>
+            <span class="wizard-card-cta">Ver opciones <span aria-hidden="true">→</span></span>
+          </summary>
+          <div class="wizard-panel">
+            <p class="wizard-panel-label">¿Cuántos días te gustaría quedarte?</p>
+            <div class="chip-group" role="group" aria-label="Cantidad de días" data-chip-group>
+              <button type="button" class="chip" data-days="2">2 días</button>
+              <button type="button" class="chip" data-days="3">3 días</button>
+              <button type="button" class="chip" data-days="4">4 días</button>
+            </div>
+            <div class="budget-cta-wrap">
+              <button type="button" class="btn btn-primary" data-budget-cta>Solicitar presupuesto personalizado</button>
+              <p class="budget-note" data-budget-note hidden></p>
+            </div>
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee decorativo -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track" data-marquee>
+      <span>Zona Sur</span><span>·</span><span>Quintas</span><span>·</span>
+      <span>Cumpleaños</span><span>·</span><span>Casamientos</span><span>·</span>
+      <span>Reuniones</span><span>·</span><span>Egresos</span><span>·</span>
+      <span>Eventos corporativos</span><span>·</span><span>Estadías de 2 a 4 días</span><span>·</span>
+    </div>
+  </div>
+
+  <!-- =============================================================
+       LA SOÑADA EVENTOS
+       ============================================================= -->
+  <section class="section section-eventos" id="eventos">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-kicker">La Soñada Eventos</p>
+        <h2 class="section-title">Un quincho con todo listo<br class="hide-mobile"> para <em>celebrar</em></h2>
+        <p class="section-lead">Ideal para cumpleaños, casamientos, reuniones, egresos y eventos corporativos. Espacio verde, quincho techado con mesas y sillas para 150 personas, y una pileta con jacuzzi para refrescarse entre brindis.</p>
+      </div>
+
+      <ul class="feature-grid" data-reveal>
+        <li class="feature-item"><span class="feature-icon" aria-hidden="true">🌳</span>Espacio verde</li>
+        <li class="feature-item"><span class="feature-icon" aria-hidden="true">🧊</span>Freezer</li>
+        <li class="feature-item"><span class="feature-icon" aria-hidden="true">❄️</span>Heladera</li>
+        <li class="feature-item"><span class="feature-icon" aria-hidden="true">🔥</span>Horno de barro</li>
+        <li class="feature-item"><span class="feature-icon" aria-hidden="true">🍳</span>Cocina</li>
+        <li class="feature-item"><span class="feature-icon" aria-hidden="true">🍖</span>Parrilla grande</li>
+        <li class="feature-item"><span class="feature-icon" aria-hidden="true">🪵</span>Estaca y fogonero</li>
+        <li class="feature-item"><span class="feature-icon" aria-hidden="true">🪑</span>Quincho para 150 personas</li>
+        <li class="feature-item"><span class="feature-icon" aria-hidden="true">🧖</span>Sauna</li>
+        <li class="feature-item"><span class="feature-icon" aria-hidden="true">🚿</span>Ducha</li>
+        <li class="feature-item"><span class="feature-icon" aria-hidden="true">🏊</span>Pileta con jacuzzi</li>
+        <li class="feature-item"><span class="feature-icon" aria-hidden="true">🛋️</span>Reposeras</li>
+        <li class="feature-item"><span class="feature-icon" aria-hidden="true">🚻</span>2 baños</li>
+        <li class="feature-item"><span class="feature-icon" aria-hidden="true">📶</span>Wifi</li>
+      </ul>
+
+      <p class="pricing-note" data-reveal>Costo por persona · Horario de uso: 8:00 a 19:00 hs</p>
+
+      <!-- GALERÍA EVENTOS — fotos reales del quincho.
+           Para sumar más fotos: copiarlas en /images/eventos/ y agregar acá
+           un <div class="gallery-item"><img src="images/eventos/tu-foto.jpg" alt="..." loading="lazy"></div> -->
+      <div class="gallery-masonry" data-reveal>
+        <div class="gallery-item"><img src="images/eventos/quincho-techo-paja.jpg" alt="Quincho con techo de paja y grandes columnas de madera" loading="lazy" decoding="async"></div>
+        <div class="gallery-item"><img src="images/eventos/pileta-jacuzzi.jpg" alt="Pileta con jacuzzi integrado" loading="lazy" decoding="async"></div>
+        <div class="gallery-item"><img src="images/eventos/quincho-mesas-sillas.jpg" alt="Quincho con mesas y sillas listo para un evento" loading="lazy" decoding="async"></div>
+        <div class="gallery-item"><img src="images/eventos/parrilla-grande.jpg" alt="Parrilla grande de material" loading="lazy" decoding="async"></div>
+        <div class="gallery-item"><img src="images/eventos/pileta-jardin.jpg" alt="Pileta rodeada de jardín y árboles" loading="lazy" decoding="async"></div>
+        <div class="gallery-item"><img src="images/eventos/horno-de-barro.jpg" alt="Horno de barro y cocina del quincho" loading="lazy" decoding="async"></div>
+        <div class="gallery-item"><img src="images/eventos/quincho-cocina-bar.jpg" alt="Barra y cocina bajo el quincho" loading="lazy" decoding="async"></div>
+        <div class="gallery-item"><img src="images/eventos/sauna.jpg" alt="Sauna de madera" loading="lazy" decoding="async"></div>
+        <div class="gallery-item"><img src="images/eventos/galeria-techada.jpg" alt="Galería techada de acceso a la casa principal" loading="lazy" decoding="async"></div>
+        <div class="gallery-item"><img src="images/eventos/espacio-verde-reposeras.jpg" alt="Espacio verde con reposeras junto a la pileta" loading="lazy" decoding="async"></div>
+        <div class="gallery-item"><img src="images/eventos/ducha.jpg" alt="Ducha del área de pileta" loading="lazy" decoding="async"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================================
+       LA SOÑADA TEMPORAL
+       ============================================================= -->
+  <section class="section section-temporal" id="temporal">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-kicker">La Soñada Temporal</p>
+        <h2 class="section-title">La casa entera,<br class="hide-mobile"> unos días para <em>desconectar</em></h2>
+        <p class="section-lead">Se alquila de 2 a 4 días, con costo por día, para hasta 6 personas. Quincho, parrilla y pileta propios, más una casa con todo lo necesario para quedarte cómodo.</p>
+      </div>
+
+      <ul class="feature-grid" data-reveal>
+        <li class="feature-item"><span class="feature-icon" aria-hidden="true">🍖</span>Quincho y parrilla</li>
+        <li class="feature-item"><span class="feature-icon" aria-hidden="true">🏊</span>Pileta</li>
+        <li class="feature-item"><span class="feature-icon" aria-hidden="true">🌳</span>Espacio verde</li>
+        <li class="feature-item"><span class="feature-icon" aria-hidden="true">📶</span>Wifi</li>
+        <li class="feature-item"><span class="feature-icon" aria-hidden="true">🛋️</span>Living completo</li>
+        <li class="feature-item"><span class="feature-icon" aria-hidden="true">🍳</span>Cocina y comedor completo</li>
+        <li class="feature-item"><span class="feature-icon" aria-hidden="true">🚻</span>Baño completo</li>
+        <li class="feature-item"><span class="feature-icon" aria-hidden="true">🛏️</span>Habitación matrimonial</li>
+        <li class="feature-item"><span class="feature-icon" aria-hidden="true">🛏️</span>Habitación con 2 camas individuales</li>
+      </ul>
+
+      <p class="pricing-note" data-reveal>Alquiler de 2 a 4 días · Costo por día · Hasta 6 personas</p>
+
+      <!-- GALERÍA TEMPORAL — CARGAR FOTOS ACÁ.
+           Todavía no hay fotos de la casa de estadía. Cuando las tengas:
+           1) copiarlas en /images/temporal/
+           2) reemplazar cada <div class="gallery-placeholder"> de abajo por
+              <div class="gallery-item"><img src="images/temporal/tu-foto.jpg" alt="..." loading="lazy"></div>
+           Ver también images/temporal/LEEME.txt -->
+      <div class="gallery-masonry gallery-masonry--placeholder" data-reveal>
+        <div class="gallery-placeholder"><span aria-hidden="true">📷</span>Foto próximamente</div>
+        <div class="gallery-placeholder"><span aria-hidden="true">📷</span>Foto próximamente</div>
+        <div class="gallery-placeholder"><span aria-hidden="true">📷</span>Foto próximamente</div>
+        <div class="gallery-placeholder"><span aria-hidden="true">📷</span>Foto próximamente</div>
+        <div class="gallery-placeholder"><span aria-hidden="true">📷</span>Foto próximamente</div>
+        <div class="gallery-placeholder"><span aria-hidden="true">📷</span>Foto próximamente</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================================
+       CALENDARIO DE DISPONIBILIDAD
+       ============================================================= -->
+  <section class="section section-calendario" id="calendario" data-reveal>
+    <div class="container">
+      <div class="section-header">
+        <p class="section-kicker">Reservas</p>
+        <h2 class="section-title">Calendario de disponibilidad</h2>
+        <p class="section-lead">Estos son los días libres y reservados. Si tenés dudas sobre una fecha puntual, escribinos por WhatsApp y te confirmamos al toque.</p>
+      </div>
+
+      <!--
+        TODO (conectar calendario real):
+        1) En Google Calendar del cliente: Configuración del calendario → "Integrar calendario"
+           → activar "Hacer disponible al público" → copiar el "Código de inserción" (iframe) o el "ID de calendario".
+        2) Reemplazar el "src" del iframe de abajo por la URL que da Google (o cambiar solo
+           el parámetro src=<ID_DE_CALENDARIO> si el formato coincide).
+        3) Alternativa a futuro: reemplazar este iframe por una integración con la API de
+           Google Calendar (requiere backend/serverless — este sitio hoy es 100% estático).
+      -->
+      <div class="calendar-wrap">
+        <iframe
+          class="calendar-iframe"
+          src="https://calendar.google.com/calendar/embed?src=espaciolasonada%40gmail.com&ctz=America%2FArgentina%2FBuenos_Aires&mode=MONTH&showTitle=0&showPrint=0&showCalendars=0"
+          title="Calendario de disponibilidad de Espacio la Soñada"
+          loading="lazy"
+          style="border:0"
+        ></iframe>
+      </div>
+      <p class="calendar-note">¿No ves el calendario o preferís confirmar directo? Escribinos por <a data-whatsapp-link href="#" target="_blank" rel="noopener">WhatsApp</a>.</p>
+    </div>
+  </section>
+
+  <!-- =============================================================
+       PRÓXIMAMENTE
+       ============================================================= -->
+  <section class="banner-proximamente" data-reveal>
+    <div class="container banner-proximamente-inner">
+      <p class="banner-kicker">Próximamente</p>
+      <p class="banner-title">Espacio la Soñada en la <em>Costa Argentina</em></p>
+      <p class="banner-sub">Estamos preparando un nuevo espacio para vivir la playa con la misma calidez de siempre.</p>
+    </div>
+  </section>
+
+  <!-- =============================================================
+       QUIÉNES SOMOS
+       ============================================================= -->
+  <section class="section section-nosotros" id="nosotros" data-reveal>
+    <div class="container nosotros-grid">
+      <div>
+        <p class="section-kicker">Quiénes somos</p>
+        <h2 class="section-title">Una familia lomense,<br class="hide-mobile"> veinte años <em>abriendo las puertas</em></h2>
+      </div>
+      <p class="nosotros-text">Somos una familia de Lomas de Zamora con 20 años de trayectoria alquilando quintas en Zona Sur. Empezamos abriendo nuestro propio espacio para reuniones familiares y, con el tiempo, se convirtió en el lugar donde muchas otras familias celebraron sus cumpleaños, casamientos y despedidas. Hoy seguimos haciendo lo mismo de siempre: recibir a cada grupo como si fuera el nuestro.</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- =============================================================
+     FOOTER
+     ============================================================= -->
+<footer class="footer" id="contacto">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="images/site/logo-full.png" alt="Espacio la Soñada" class="footer-logo-img" width="1300" height="964">
+      <p class="footer-tagline">Familia lomense · 20 años alquilando quintas</p>
+      <a class="btn btn-primary footer-whatsapp" data-whatsapp-link href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.92 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.13c-.24.68-1.4 1.3-1.93 1.37-.5.08-1.12.11-1.8-.11-.42-.13-.95-.31-1.63-.6-2.87-1.24-4.74-4.13-4.88-4.32-.14-.19-1.17-1.55-1.17-2.96s.73-2.1 1-2.39c.26-.28.57-.35.76-.35h.55c.18 0 .42-.07.65.5.24.58.81 2 .88 2.14.07.14.12.31.02.5-.09.19-.14.31-.28.48-.14.16-.29.36-.42.49-.14.14-.28.29-.12.57.16.28.71 1.17 1.52 1.9 1.05.94 1.93 1.23 2.21 1.37.28.14.44.12.6-.07.16-.19.68-.79.87-1.06.18-.28.37-.23.62-.14.26.09 1.63.77 1.91.91.28.14.47.21.53.33.07.12.07.68-.17 1.36z"/></svg>
+        Escribinos por WhatsApp
+      </a>
+      <div class="footer-social">
+        <a class="social-link" data-instagram-link href="#" target="_blank" rel="noopener" aria-label="Instagram de La Soñada Eventos">
+          <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.58.01 4.85.07 1.17.05 1.97.24 2.43.4a4.9 4.9 0 0 1 1.77 1.15 4.9 4.9 0 0 1 1.15 1.77c.16.46.35 1.26.4 2.43.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.24 1.97-.4 2.43a4.9 4.9 0 0 1-1.15 1.77 4.9 4.9 0 0 1-1.77 1.15c-.46.16-1.26.35-2.43.4-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.97-.24-2.43-.4a4.9 4.9 0 0 1-1.77-1.15 4.9 4.9 0 0 1-1.15-1.77c-.16-.46-.35-1.26-.4-2.43C2.21 15.58 2.2 15.2 2.2 12s.01-3.58.07-4.85c.05-1.17.24-1.97.4-2.43a4.9 4.9 0 0 1 1.15-1.77A4.9 4.9 0 0 1 5.59 1.8c.46-.16 1.26-.35 2.43-.4C9.29 1.34 9.67 1.33 12 1.33Zm0 1.98c-3.15 0-3.5.01-4.73.07-.96.04-1.48.2-1.83.34-.46.18-.78.39-1.13.74-.35.35-.56.67-.74 1.13-.14.35-.3.87-.34 1.83-.06 1.23-.07 1.58-.07 4.73s.01 3.5.07 4.73c.04.96.2 1.48.34 1.83.18.46.39.78.74 1.13.35.35.67.56 1.13.74.35.14.87.3 1.83.34 1.23.06 1.58.07 4.73.07s3.5-.01 4.73-.07c.96-.04 1.48-.2 1.83-.34.46-.18.78-.39 1.13-.74.35-.35.56-.67.74-1.13.14-.35.3-.87.34-1.83.06-1.23.07-1.58.07-4.73s-.01-3.5-.07-4.73c-.04-.96-.2-1.48-.34-1.83a3 3 0 0 0-.74-1.13 3 3 0 0 0-1.13-.74c-.35-.14-.87-.3-1.83-.34-1.23-.06-1.58-.07-4.73-.07Zm0 3.37a5.45 5.45 0 1 1 0 10.9 5.45 5.45 0 0 1 0-10.9Zm0 1.98a3.47 3.47 0 1 0 0 6.94 3.47 3.47 0 0 0 0-6.94Zm5.66-2.2a1.27 1.27 0 1 1 0 2.55 1.27 1.27 0 0 1 0-2.55Z"/></svg>
+        </a>
+        <a class="social-link" data-tiktok-link href="#" target="_blank" rel="noopener" aria-label="TikTok de La Soñada Eventos">
+          <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path fill="currentColor" d="M16.6 2h-3.2v13.9c0 1.53-1.24 2.8-2.8 2.8a2.8 2.8 0 0 1-2.8-2.8 2.8 2.8 0 0 1 2.8-2.8c.28 0 .55.04.8.12V9.98a6 6 0 0 0-.8-.05A6 6 0 0 0 4.6 16a6 6 0 0 0 6 6 6 6 0 0 0 6-6V8.4a8.1 8.1 0 0 0 4.6 1.43V6.6a4.9 4.9 0 0 1-4.6-4.6Z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h3 class="footer-heading">Navegación</h3>
+      <a class="footer-link" href="#elegir">Elegí tu experiencia</a>
+      <a class="footer-link" href="#eventos">La Soñada Eventos</a>
+      <a class="footer-link" href="#temporal">La Soñada Temporal</a>
+      <a class="footer-link" href="#calendario">Disponibilidad</a>
+      <a class="footer-link" href="#nosotros">Nosotros</a>
+    </div>
+
+    <div class="footer-col">
+      <h3 class="footer-heading">Contacto</h3>
+      <p class="footer-text">Zona Sur, Provincia de Buenos Aires</p>
+      <p class="footer-text">Ubicación exacta a coordinar por WhatsApp</p>
+      <p class="footer-text">@lasonadaeventos</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© <span data-year></span> Espacio la Soñada. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<!-- =============================================================
+     BOTÓN FLOTANTE DE WHATSAPP — visible en todo el sitio
+     ============================================================= -->
+<a class="whatsapp-float" data-whatsapp-link data-magnetic data-magnetic-strength="0.2" href="#" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp">
+  <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.92 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.13c-.24.68-1.4 1.3-1.93 1.37-.5.08-1.12.11-1.8-.11-.42-.13-.95-.31-1.63-.6-2.87-1.24-4.74-4.13-4.88-4.32-.14-.19-1.17-1.55-1.17-2.96s.73-2.1 1-2.39c.26-.28.57-.35.76-.35h.55c.18 0 .42-.07.65.5.24.58.81 2 .88 2.14.07.14.12.31.02.5-.09.19-.14.31-.28.48-.14.16-.29.36-.42.49-.14.14-.28.29-.12.57.16.28.71 1.17 1.52 1.9 1.05.94 1.93 1.23 2.21 1.37.28.14.44.12.6-.07.16-.19.68-.79.87-1.06.18-.28.37-.23.62-.14.26.09 1.63.77 1.91.91.28.14.47.21.53.33.07.12.07.68-.17 1.36z"/></svg>
+</a>
+
+<!-- Lightbox simple para la galería de fotos -->
+<div class="lightbox" data-lightbox aria-hidden="true">
+  <button type="button" class="lightbox-close" data-lightbox-close aria-label="Cerrar">✕</button>
+  <img class="lightbox-img" data-lightbox-img src="" alt="">
+</div>
+
+<!-- datos de marca primero (defer preserva el orden), después el entry point -->
+<script defer src="lib/manifest.js"></script>
+<script defer src="main.js?v=20260813"></script>
+</body>
+</html>

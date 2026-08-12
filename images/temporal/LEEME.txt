@@ -1,0 +1,8 @@
+Esta carpeta está lista para las fotos de "La Soñada Temporal" (la casa de estadía).
+
+Cuando tengas las fotos:
+1. Copiá los archivos acá (formato .jpg, .png o .webp, nombres simples sin espacios: living.jpg, habitacion-matrimonial.jpg, etc.)
+2. Abrí index.html y buscá el comentario "GALERÍA TEMPORAL — CARGAR FOTOS ACÁ" (sección La Soñada Temporal).
+3. Reemplazá cada tarjeta placeholder <div class="gallery-placeholder"> por un <img src="images/temporal/tu-foto.jpg" alt="..." loading="lazy">, siguiendo el mismo formato que usa la galería de Eventos más arriba en el archivo.
+
+Mientras tanto, el sitio muestra tarjetas "Foto próximamente" para no dejar la sección vacía.
